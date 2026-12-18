@@ -1,0 +1,17 @@
+{
+  "name": "mob-maps-geolocation-geofencing",
+  "displayName": "Battery-Safe Background Geolocation, Maps Clustering, and Geofencing (Định vị Nền Tiết kiệm Pin, Gom cụm Bản đồ và Geofencing)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-maps-geolocation-geofencing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Battery-Safe Background Geolocation, Maps Clustering, and Geofencing | Định vị Nền Tiết kiệm Pin, Gom cụm Bản đồ và Geofencing - Triển khai định vị nền/tiền cảnh tiết kiệm pin",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-maps-geolocation-geofencing (Định vị Nền Tiết kiệm Pin, Gom cụm Bản đồ và Geofencing) to my current task",
+    "Validate inputs and checklist for mob-maps-geolocation-geofencing"
+  ]
+}
